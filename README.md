@@ -4,7 +4,6 @@
 
 ### [설치 파일 내려받기](https://github.com/born520/popup-closer/releases/download/v0.9.0/PopupAutoCloser_Setup_0.9.0.exe)
 
-SHA-256: `8c28784a7e7ef96a102e2afd304d05b8644efdfc1d9e0e9a8c834cc4423fb143`
 
 ## 설치
 1. 내려받은 파일을 더블클릭합니다.
